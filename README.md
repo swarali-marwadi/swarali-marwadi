@@ -44,4 +44,4 @@ Beyond core engineering, I bridge the gap between technical logic and visual com
 - **Enterprise Readiness:** Strengthening advanced backend patterns, scalable database optimization, and OOP guidelines.
 - **Banking Risk Analytics Engine:** A predictive modeling pipeline leveraging synthetic transaction logs and gradient boosting to assess risk.
 
-**Let's Collaborate:** [LinkedIn](https://linkedin.com/in/swarali-marwadi/) | swaralimarwadi1211@gmail.com
+**Let's Collaborate:** [LinkedIn]([https://linkedin.com/in/swarali-marwadi/](https://www.linkedin.com/in/swarali-marwadi-939171335/)) | swaralimarwadi1211@gmail.com
