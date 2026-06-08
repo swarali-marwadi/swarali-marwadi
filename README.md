@@ -1,4 +1,4 @@
-# Hi, I'm Swarali Marwadi 
+# Hello, I'm Swarali Marwadi 
 
 I am a 2nd-Year B.Tech Information Technology student at Cummins College of Engineering for Women (CCOEW), Pune (Class of 2028). I specialize in robust backend logic, data structures, relational database design, and building AI-driven prototypes. 
 
