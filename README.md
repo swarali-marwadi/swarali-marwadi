@@ -22,19 +22,19 @@ Beyond core engineering, I bridge the gap between technical logic and visual com
 
 * **[Disaster Relief Management System](https://github.com/swarali-marwadi/Disaster_Management_DBMS_Mini)**
   Built a role-based asset tracking platform with a normalized MySQL database (3NF). Implemented REST APIs via Node.js/Express.js to manage complex supplier workflows and resource dispatches. Cloud-deployed using Aiven, Render, and Netlify.
-  
+
+* **[Smart Timetable Generator System](https://github.com/swarali-marwadi/Smart_Timetable_Generator)**
+  Designed a custom scheduling application in Java that enforces real-world constraints (classroom availability, zero clashes, fixed breaks) using efficient data structure mapping. *(Awarded 2nd Runner-Up at BUFFER 6.0)*
+
 * **AI-Powered Train Traffic Control System**
   Developed an optimization platform for Indian Railways during the Smart India Hackathon (SIH) 2025. Utilized Python, Streamlit, and Pandas to process real-world spatial constraints, helping section controllers minimize traffic delays.
-
-* **Timetable Generator System**
-  Designed a custom scheduling application in Java that enforces real-world constraints (classroom availability, zero clashes, fixed breaks) using efficient data structure mapping. *(Awarded 2nd Runner-Up at BUFFER 6.0)*
 
 ---
 
 ### Key Achievements & Leadership
 
 - **Hackathons:** Smart India Hackathon 2025 Internal Shortlist | BUFFER 6.0 2nd Runner-Up | CODIGO 3.1 2nd Runner-Up.
-- **Aptitude:** National Creativity Aptitude Test (NCAT) 2025 — AIR-4.
+- **Aptitude:** National Creativity Aptitude Test (NCAT) 2025 | AIR-4.
 - **Community:** Graphics Team Head at The Debating Society (CCOEW) | Curation Team Member at TEDxCCOEW.
 
 ---
